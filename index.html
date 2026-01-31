@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBuddies - Your Travel Companion</title>
+  <link href="style.css" rel="stylesheet">
+  
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png.png" alt="TravelBuddies Logo">
+      <h1>TravelBuddies</h1>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+       <li><a href="#profile">Profile</a></li>
+        <li><a href="#login">Login</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Never Travel Alone Again</h2>
+    <p>Explore India with confidence – safe, personalized travel assistance for seniors, solo travelers, and more.</p>
+  </section>
+ 
+  <section id="about">
+    <h2>About TravelBuddies</h2>
+    <p>
+      TravelBuddies offers trained, behavior-certified companions for senior citizens, solo women travelers, and international guests across India. Our mission is to provide safe, meaningful, and enjoyable travel experiences to those who prefer a reliable companion during their journey.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Professional Travel Companions for Hire</li>
+      <li>Senior-Friendly Domestic Tours</li>
+      <li>Support for Solo Women and International Travelers</li>
+      <li>On-Trip Assistance & Safety Assurance</li>
+      <li>Tailored Itineraries with Companion Involvement</li>
+    </ul>
+  </section>
+
+  <section id="login">
+    <h2>Login to Your Account</h2>
+    <form>
+      <input type="email" placeholder="Email Address" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="profile">
+    <h2>Your Travel Profile</h2>
+    <p>Name: [Traveler Name]</p>
+    <p>Upcoming Trip: Jaipur with TravelBuddy  - May 12</p>
+    <p>Trip Notes: Airport pickup arranged, 4-day cultural experience</p>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form>
+      <input type="text" placeholder="Your Name" />
+      <textarea placeholder="Share your travel experience with us..."></textarea>
+      <button type="submit">Send Feedback</button>
+    </form>
+  </section>
+
+  <section id="language">
+    <h2>Choose Your Language</h2>
+    <select>
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+      <option value="fr">French</option>
+      <option value="de">German</option>
+    </select>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TravelBuddies. All rights reserved. | Your Journey. Our Companion.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('nav-links');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</body>
+
+</html>
